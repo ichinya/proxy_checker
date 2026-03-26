@@ -1,5 +1,5 @@
 pip==26.0
-requests[socks]==2.31.0
+requests[socks]==2.33.0
 fake-agent~=0.1.4
 python-dotenv==1.0.0
 pika==1.3.2

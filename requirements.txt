@@ -1,4 +1,4 @@
-pip==26.0
+pip==26.1
 requests[socks]==2.33.0
 fake-agent~=0.1.4
 python-dotenv==1.2.2
